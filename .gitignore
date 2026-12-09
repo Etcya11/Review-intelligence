@@ -1,0 +1,11 @@
+# raw and intermediate data stay local (large, and raw text is not ours to republish)
+data/raw/
+data/sample_raw/
+data/clean/
+data/interim/
+data/cache/
+# data/processed/ IS committed: the deployed dashboard reads it
+.env
+__pycache__/
+.venv/
+*.pyc

@@ -1,0 +1,10 @@
+# Everything needed to run the data pipeline locally
+-r requirements.txt
+google-play-scraper>=1.2.7
+numpy>=1.26
+scikit-learn>=1.3          # includes HDBSCAN
+umap-learn>=0.5.5
+sentence-transformers>=3.0
+python-dotenv>=1.0
+groq>=0.11                 # if you use Groq
+google-genai>=1.0          # if you use Gemini

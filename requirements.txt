@@ -1,0 +1,5 @@
+# Dashboard only (this is what Streamlit Community Cloud installs)
+streamlit>=1.40
+pandas>=2.1
+pyarrow>=14.0
+plotly>=5.20
