@@ -4,7 +4,7 @@ Turns tens of thousands of Play Store reviews for competing Indian apps into a c
 
 **Category:** UPI and payments (PhonePe, Google Pay, Paytm, CRED, BHIM). Change it in `config.py`.
 
-<!-- After deploying, add:  **Live demo:** https://your-app.streamlit.app -->
+**Live demo:** https://review-intelligence-parth.streamlit.app/
 
 ## Screenshots
 
